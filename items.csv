@@ -1,0 +1,7 @@
+sku,on_hand,reserved,lead_days,buffer_days,pack,unit_cents
+MOSS,10,2,7,2,6,350
+PUMICE,15,0,9,1,5,120
+TRAY,1,0,4,0,4,250
+SCOOP,14,1,4,1,6,110
+FIBRE,0,0,8,2,10,210
+MIST,1,2,6,0,4,155

@@ -1,0 +1,5 @@
+reference,sku,qty,eta_days,confirmed
+IN-A,MOSS,4,5,yes
+IN-B,MOSS,12,19,yes
+IN-C,TRAY,8,1,no
+IN-D,PUMICE,5,2,yes

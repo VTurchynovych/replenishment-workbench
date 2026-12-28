@@ -1,0 +1,7 @@
+sku,net_units,days,target,free,due,excluded,suggested,cost_cents,status
+FIBRE,0,17,0,0,0,0,0,0,NO_HISTORY
+MIST,10,13,5,-1,0,0,0,0,CHECK_RESERVATIONS
+MOSS,40,16,22,8,4,12,12,4200,BUY
+PUMICE,25,17,15,15,5,0,0,0,COVERED
+SCOOP,8,12,4,13,0,0,0,0,COVERED
+TRAY,10,11,4,1,0,8,4,1000,BUY
